@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "name": "8tv Pack",
+  "models": [
+    {
+      "id": "vivian",
+      "name": "Vivian",
+      "file": "models/vivian.glb"
+    },
+    {
+      "id": "21",
+      "name": "21",
+      "file": "models/21.glb"
+    },
+    {
+      "id": "alto",
+      "name": "Alto",
+      "file": "models/alto.glb"
+    },
+    {
+      "id": "teagan",
+      "name": "Teagan",
+      "file": "models/teagan.glb"
+    },
+    {
+      "id": "lain",
+      "name": "Lain",
+      "file": "models/lain.glb"
+    },
+    {
+      "id": "cialanky",
+      "name": "Cialanky",
+      "file": "models/cialanky.glb"
+    },
+    {
+      "id": "inky",
+      "name": "Inky",
+      "file": "models/inky.glb"
+    },
+    {
+      "id": "nick",
+      "name": "Nick",
+      "file": "models/nick.glb"
+    },
+    {
+      "id": "janitor",
+      "name": "Janitor",
+      "file": "models/janitor.glb"
+    },
+    {
+      "id": "gondola",
+      "name": "Gondola",
+      "file": "models/gondola.glb"
+    },
+    {
+      "id": "rob",
+      "name": "R.O.B.",
+      "file": "models/rob.glb"
+    },
+    {
+      "id": "rob-fcr",
+      "name": "R.O.B. (F.C.R.)",
+      "file": "models/rob-fcr.glb",
+      "variantOf": "rob",
+      "variant": "F.C.R."
+    },
+    {
+      "id": "vio-blue",
+      "name": "Blue",
+      "file": "models/vio-blue.glb"
+    },
+    {
+      "id": "vio-green",
+      "name": "Green",
+      "file": "models/vio-green.glb"
+    },
+    {
+      "id": "vio-red",
+      "name": "Red",
+      "file": "models/vio-red.glb"
+    },
+    {
+      "id": "vio-shadow",
+      "name": "Shadow (Blue Eyes)",
+      "file": "models/vio-shadow.glb"
+    },
+    {
+      "id": "vio-shadow_black_red_eyes",
+      "name": "Shadow (Black Body, Red Eyes)",
+      "file": "models/vio-shadow_black_red_eyes.glb"
+    },
+    {
+      "id": "vio-shadow_red_eyes",
+      "name": "Shadow (Red Eyes)",
+      "file": "models/vio-shadow_red_eyes.glb"
+    },
+    {
+      "id": "vio-shadow_red_eyes_white_skin",
+      "name": "Shadow (Red Eyes, White Skin)",
+      "file": "models/vio-shadow_red_eyes_white_skin.glb"
+    },
+    {
+      "id": "vio-vio",
+      "name": "Vio",
+      "file": "models/vio-vio.glb"
+    },
+    {
+      "id": "jasongrant-black",
+      "name": "Mercenary (Black)",
+      "file": "models/jasongrant-black.glb"
+    },
+    {
+      "id": "jasongrant-blue",
+      "name": "Mercenary (Blue)",
+      "file": "models/jasongrant-blue.glb"
+    },
+    {
+      "id": "jasongrant-green",
+      "name": "Mercenary (Green)",
+      "file": "models/jasongrant-green.glb"
+    },
+    {
+      "id": "jasongrant-purple",
+      "name": "Mercenary (Purple)",
+      "file": "models/jasongrant-purple.glb"
+    },
+    {
+      "id": "jasongrant-red",
+      "name": "Mercenary (Red)",
+      "file": "models/jasongrant-red.glb"
+    },
+    {
+      "id": "jasongrant-white",
+      "name": "Mercenary (White)",
+      "file": "models/jasongrant-white.glb"
+    },
+    {
+      "id": "jasongrant-yellow",
+      "name": "Mercenary (Yellow)",
+      "file": "models/jasongrant-yellow.glb"
+    },
+    {
+      "id": "rattatewi",
+      "name": "Rattatewi",
+      "file": "models/rattatewi.glb"
+    }
+  ]
+}
